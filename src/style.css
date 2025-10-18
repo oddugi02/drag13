@@ -1,0 +1,257 @@
+html,
+body {
+    overflow: hidden;
+    margin: 0px;
+    user-select: none;
+    width: 100%;
+    height: 100%;
+}
+
+#back {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-family: "Sunflower", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    color: black;
+    font-size: 18px;
+}
+
+#one {
+    font-size: 20px;
+    top: 30px;
+    left: 15px;
+    position: absolute;
+    font-family: "Sunflower", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+
+#box {
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    border-radius: 12px;
+    background-color: lightgray;
+}
+
+#two {
+    font-size: 20px;
+    top: 60px;
+    left: 15px;
+    position: absolute;
+    font-family: "Sunflower", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+/* top +30px */
+
+#face {
+    font-size: 100px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+}
+
+#endsay {
+    font-size: 30px;
+    color: black;
+    font-family: "Sunflower", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    width: 150px;
+    height: 45px;
+    background-color: transparent;
+    border: 2px solid black;
+    line-height: 1.6;
+}
+
+#sorry {
+    font-family: "Sunflower", sans-serif;
+    font-weight: 300;
+    font-style: oblique;
+    width: 80px;
+    height: 40px;
+    background-color: lightsteelblue;
+    font-size: 25px;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 30px;
+    right: 15px;
+}
+
+#three {
+    font-size: 20px;
+    top: 90px;
+    left: 15px;
+    position: absolute;
+    font-family: "Sunflower", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+/* top +30px */
+
+#shelf1 {
+    background-color: green;
+    width: 200px;
+    height: 20px;
+    position: absolute;
+    top: 55px;
+    right: 0px;
+}
+
+#shelf2 {
+    background-color: green;
+    width: 200px;
+    height: 20px;
+    position: absolute;
+    top: 140px;
+    right: 0px;
+}
+
+#shelf3 {
+    background-color: green;
+    width: 200px;
+    height: 20px;
+    position: absolute;
+    top: 235px;
+    right: 0px;
+}
+
+#cart {
+    font-size: 25px;
+    font-family: "Sunflower", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    width: 400px;
+    height: 170px;
+    background-color: skyblue;
+    border: 4px dashed darkgray;
+    border-radius: 10%;
+    position: absolute;
+    bottom: 0px;
+
+}
+
+#shoplist {
+    width: 100px;
+    height: 130px;
+    background-color: pink;
+    border-radius: 5px;
+    font-family: "Sunflower", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    color: #383e42;
+}
+
+#egg {
+    font-size: 35px;
+    position: absolute;
+    top: 100px;
+    left: 140px;
+}
+
+#cheese {
+    font-size: 45px;
+    position: absolute;
+    top: 95px;
+    right: 90px;
+}
+
+#bread {
+    font-size: 55px;
+    position: absolute;
+    top: 82px;
+    left: 250px;
+}
+
+#tomato {
+    font-size: 45px;
+    position: absolute;
+    top: 190px;
+    left: 160px;
+}
+
+#avocado {
+    font-size: 43px;
+    position: absolute;
+    top: 191px;
+    left: 230px;
+}
+
+#shampoo {
+    position: absolute;
+    top: 0px;
+    left: 140px;
+    font-size: 50px;
+}
+
+#four {
+    font-size: 20px;
+    top: 120px;
+    left: 15px;
+    position: absolute;
+    font-family: "Sunflower", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+/* top +30px */
+
+#canvas {
+    position: relative;
+    width: 400px;
+    height: 200px;
+    border: 2px solid #ccc;
+    margin: 20px;
+    position: absolute;
+    top: 150px;
+    left: 0px;
+}
+
+#pencil {
+    position: absolute;
+    top: 150px;
+    left: 50px;
+    font-size: 30px;
+    cursor: grab;
+    user-select: none;
+}
+
+#textline1 {
+    font-family: "Sunflower", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 19.5px;
+}
+
+
+#clickdrag {
+    font-size: 15px;
+    font-family: "Sunflower", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    color: blue;
+}
+
+#pencil {
+    font-size: 50px;
+    border: 2px solid black;
+    position: absolute;
+    top: 160px;
+    left: 20px;
+}
+
+#textline2 {
+    font-size: 50px;
+    text-align: center;
+    position: absolute;
+    top: 20px;
+    left: 120px;
+}
